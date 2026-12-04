@@ -1,0 +1,23 @@
+# Modelo das contas usadas só para tirar prints dos sistemas.
+# Copie este arquivo para ".env.capturas" (mesma pasta) e preencha.
+# ".env.capturas" está no .gitignore: nunca vai para o GitHub.
+#
+# Regras:
+#  - Use CONTAS DE TESTE/DEMO com dados fictícios. Nunca a conta real de um cliente.
+#  - Prefira o ambiente dev/staging. Produção só se os dados forem fictícios ou eu puder mascarar.
+#  - Pode deixar em branco o sistema que não quiser capturar.
+
+# Sinucão ERP
+SINUCAO_URL=
+SINUCAO_USUARIO=
+SINUCAO_SENHA=
+
+# Pitstop 3D — controle interno
+PITSTOP_URL=
+PITSTOP_USUARIO=
+PITSTOP_SENHA=
+
+# ControleContas (só se houver ambiente com dados fictícios)
+CONTROLECONTAS_URL=
+CONTROLECONTAS_USUARIO=
+CONTROLECONTAS_SENHA=
