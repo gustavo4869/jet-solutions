@@ -13,6 +13,7 @@
   <meta name="theme-color" content="#0b0f17">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f17'/%3E%3Cpath d='M18 14h28v22a14 14 0 0 1-14 14h-2a14 14 0 0 1-12-7l8-4a5 5 0 0 0 4 2h2a5 5 0 0 0 5-5V22H18z' fill='%23ff8a3d'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/motion.css">
 </head>
 <body>
 
@@ -48,6 +49,9 @@
       </ul>
     </div>
   </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee__trilha"><span>C# / .NET</span><span>Angular</span><span>React</span><span>PostgreSQL</span><span>Azure</span><span>Railway</span><span>Docker</span><span>CI/CD</span><span>Pix</span><span>Mercado Pago</span><span>WhatsApp Business API</span><span>IA (Claude)</span><span>n8n</span><span>Nuvemshop</span><span>ESP32</span><span>MQTT</span><span>KiCad</span><span>Impressão 3D</span><span>C# / .NET</span><span>Angular</span><span>React</span><span>PostgreSQL</span><span>Azure</span><span>Railway</span><span>Docker</span><span>CI/CD</span><span>Pix</span><span>Mercado Pago</span><span>WhatsApp Business API</span><span>IA (Claude)</span><span>n8n</span><span>Nuvemshop</span><span>ESP32</span><span>MQTT</span><span>KiCad</span><span>Impressão 3D</span></div></div>
+
 
   <!-- SERVIÇOS -->
   <section id="servicos" class="sec">
@@ -109,12 +113,12 @@
 
         <!-- ===== SISTEMAS ===== -->
         <article class="card" data-cat="sistema">
-          <div class="shot" data-initials="SE"><span class="shot__bar"><i></i><i></i><i></i></span><img src="assets/projects/sinucao-erp.png" alt="Dashboard do ERP de cobrança de mesas (dados fictícios)" loading="lazy"></div>
+          <div class="shot" data-initials="SE"><span class="shot__bar"><i></i><i></i><i></i></span><img src="assets/projects/smart-ficha-erp.jpg" alt="Mapa gerencial do Smart Ficha ERP com os bares coloridos pela situação da cobrança (dados trocados por fictícios)" loading="lazy"></div>
           <div class="card__body">
             <span class="badge">Em produção</span>
-            <h3>Sinucão ERP</h3>
-            <p><strong>Desafio:</strong> a cobrança das mesas era feita em ficha de papel e num sistema antigo. <strong>Solução:</strong> um ERP que informatiza a rota do cobrador — leitura do contador, divisão empresa/bar, cobrança e fechamento de caixa — funcionando até sem internet, com recibos em PDF e em bobina térmica.</p>
-            <ul class="tags"><li>.NET</li><li>Angular</li><li>PostgreSQL</li><li>Multi-tenant</li><li>PWA offline</li></ul>
+            <h3>Smart Ficha ERP</h3>
+            <p><strong>Desafio:</strong> a cobrança das mesas era feita em ficha de papel e num sistema antigo. <strong>Solução:</strong> um ERP que informatiza a rota do cobrador — leitura do relógio, divisão empresa/bar, cobrança e fechamento de caixa — e hoje também frota, materiais com QR, manutenção, montador de rotas, mapa gerencial e uma assistente dentro do sistema (Fichinha). Funciona até sem internet, com recibos em PDF e em bobina térmica.</p>
+            <ul class="tags"><li>.NET</li><li>Angular</li><li>PostgreSQL</li><li>Multi-tenant</li><li>PWA offline</li><li>Mapas</li><li>IA</li></ul>
           </div>
         </article>
 
@@ -183,13 +187,13 @@
         </article>
 
         <article class="card" data-cat="site">
-          <a class="shot" href="https://www.sinucaoerp.com.br" target="_blank" rel="noopener" data-initials="SE" aria-label="Sinucão ERP"><span class="shot__bar"><i></i><i></i><i></i></span><img src="assets/projects/site-sinucaoerp.png" alt="Página inicial do site do Sinucão ERP" loading="lazy"></a>
+          <a class="shot" href="https://erp.smartficha.com" target="_blank" rel="noopener" data-initials="SE" aria-label="Smart Ficha ERP"><span class="shot__bar"><i></i><i></i><i></i></span><img src="assets/projects/site-smartficha-erp.png" alt="Página inicial do site do Smart Ficha ERP" loading="lazy"></a>
           <div class="card__body">
             <span class="badge">No ar</span>
-            <h3>Sinucão ERP — Site do produto</h3>
-            <p>Página de apresentação do ERP, com telas reais do sistema (dados de demonstração), a jornada da cobrança, módulos, recibo em bobina e lista de espera por e-mail.</p>
+            <h3>Smart Ficha ERP — Site do produto</h3>
+            <p>Página de apresentação do ERP, com telas reais do sistema (dados de demonstração), a jornada da cobrança, módulos, recibo em bobina e lista de espera por e-mail. Animada: abas em carrossel, revelação ao rolar e troca automática de módulos.</p>
             <ul class="tags"><li>Landing page</li><li>Lista de espera</li><li>Design do zero</li></ul>
-            <a class="card__link" href="https://www.sinucaoerp.com.br" target="_blank" rel="noopener">sinucaoerp.com.br ↗</a>
+            <a class="card__link" href="https://erp.smartficha.com" target="_blank" rel="noopener">erp.smartficha.com ↗</a>
           </div>
         </article>
 
@@ -368,5 +372,6 @@
 </footer>
 
 <script src="js/main.js"></script>
+<script src="js/motion.js" defer></script>
 </body>
 </html>
